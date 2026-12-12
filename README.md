@@ -1,11 +1,11 @@
-# My Capstone Project
+# Style Journal
 
-> **Students:** fill in this top section in Part 4, Step 13 of the guide. Replace everything in this box.
+
 
 **Live site:** https://your-app-name.onrender.com
-**Built by:** Your Name, CIS 4720
+**Built by:** Angelina Nguyen, CIS 4720
 
-One or two sentences about what your site keeps track of and who would use it.
+Style Journal is a personal wardrobe and thrift collection database that keeps track of clothing purchases, thrift stores, and wear history. It helps users organize their wardrobe, track their spending, and compare purchase prices across different stores.
 
 **Database design**
 
@@ -13,9 +13,9 @@ One or two sentences about what your site keeps track of and who would use it.
 
 | Table | What one row is |
 |---|---|
-| table_one | ... |
-| table_two | ... |
-| table_three | ... |
+| stores | A thrift, resale, or vintage store and its location |
+| garments | An individual clothing item and its purchase information |
+| wear_history | A record of when and how a garment was worn |
 
 ---
 
