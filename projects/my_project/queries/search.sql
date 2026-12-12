@@ -10,3 +10,20 @@
    The library version: projects/library_example/queries/search.sql
    Write your SQL below this comment. */
 
+-- searches for garments by name, brand, or category
+select
+    g.garment_id as id,
+    g.garment_name as "Garment",
+    g.brand as "Brand",
+    g.category as "Category",
+    g.color as "Color",
+    g.purchase_price as "Purchase Price",
+    s.store_name as "Store",
+    s.location as "Location"
+from garments g
+inner join stores s
+on g.store_id = s.store_id
+where g.garment_name like '%' || :term || '%'
+or g.brand like '%' || :term || '%'
+or g.category like '%' || :term || '%'
+order by g.garment_name;
