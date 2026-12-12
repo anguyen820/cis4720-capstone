@@ -54,3 +54,31 @@ create table wear_history (
     garment_id integer not null,
     foreign key (garment_id) references garments(garment_id)
 );
+
+-- creates a view that combines garment and store information
+create view garment_catalog as
+select
+    g.garment_id,
+    g.garment_name,
+    g.brand,
+    g.category,
+    g.color,
+    g.size,
+    g.condition,
+    g.purchase_price,
+    g.purchase_date,
+    s.store_name,
+    s.location,
+    s.store_type
+from garments g
+inner join stores s
+on g.store_id = s.store_id;
+
+-- prevents garments from being added with a negative purchase price
+create trigger check_purchase_price
+before insert on garments
+for each row
+when new.purchase_price < 0
+begin
+    select raise(abort, 'Purchase price cannot be negative');
+end;

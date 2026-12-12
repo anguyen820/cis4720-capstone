@@ -7,17 +7,15 @@
    The library version: projects/library_example/queries/list.sql
    Write your SQL below this comment. */
 
--- displays all garments with their purchase information and store names
+-- displays all garments and store information using the catalog view
 select
-    g.garment_id as id,
-    g.garment_name as "Garment",
-    g.brand as "Brand",
-    g.category as "Category",
-    g.color as "Color",
-    g.purchase_price as "Purchase Price",
-    s.store_name as "Store",
-    s.location as "Location"
-from garments g
-inner join stores s
-on g.store_id = s.store_id
-order by g.garment_name;
+    garment_id as id,
+    garment_name as "Garment",
+    brand as "Brand",
+    category as "Category",
+    color as "Color",
+    purchase_price as "Purchase Price",
+    store_name as "Store",
+    location as "Location"
+from garment_catalog
+order by garment_name;
