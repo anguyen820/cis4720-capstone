@@ -7,3 +7,26 @@
    The library version: projects/library_example/queries/add.sql
    Write your SQL below this comment. */
 
+-- inserts a new garment using information entered in the form
+insert into garments (
+    garment_name,
+    brand,
+    category,
+    color,
+    size,
+    condition,
+    purchase_price,
+    purchase_date,
+    store_id
+)
+values (
+    :garment_name,
+    :brand,
+    :category,
+    :color,
+    :size,
+    :condition,
+    :purchase_price,
+    :purchase_date,
+    :store_id
+);

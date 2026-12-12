@@ -44,4 +44,15 @@ ADD_TITLE = "Add a Garment"
 #        "options": "queries/add_options.sql", "required": True},
 #       {"name": "pages", "label": "Pages", "type": "number"},
 #   ]
-ADD_FORM = []
+ADD_FORM = [
+    {"name": "garment_name", "label": "Garment Name", "type": "text", "required": True},
+    {"name": "brand", "label": "Brand", "type": "text"},
+    {"name": "category", "label": "Category", "type": "text", "required": True},
+    {"name": "color", "label": "Color", "type": "text", "required": True},
+    {"name": "size", "label": "Size", "type": "text"},
+    {"name": "condition", "label": "Condition", "type": "text", "required": True},
+    {"name": "purchase_price", "label": "Purchase Price", "type": "number", "required": True},
+    {"name": "purchase_date", "label": "Purchase Date", "type": "date", "required": True},
+    {"name": "store_id", "label": "Store", "type": "select",
+     "options": "queries/add_options.sql", "required": True},
+]
