@@ -22,3 +22,35 @@
    Write your CREATE TABLE statements below this line.
    ========================================================================== */
 
+-- creates a table to store thrift store information
+create table stores (
+    store_id integer primary key,
+    store_name text not null,
+    location text not null,
+    store_type text not null
+);
+
+-- creates a table to store clothing and purchase information
+create table garments (
+    garment_id integer primary key,
+    garment_name text not null,
+    brand text,
+    category text not null,
+    color text not null,
+    size text,
+    condition text not null,
+    purchase_price real not null,
+    purchase_date text not null,
+    store_id integer not null,
+    foreign key (store_id) references stores(store_id)
+);
+
+-- creates a table to track when and how garments are worn
+create table wear_history (
+    wear_id integer primary key,
+    wear_date text not null,
+    occasion text not null,
+    styling_notes text,
+    garment_id integer not null,
+    foreign key (garment_id) references garments(garment_id)
+);

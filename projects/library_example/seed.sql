@@ -33,7 +33,7 @@ INSERT INTO books (book_id, title, author_id, genre, year_published, pages) VALU
     (11, 'The Time Machine',                       7,  'Science Fiction',  1895, 118),
     (12, 'The War of the Worlds',                  7,  'Science Fiction',  1898, 192),
     (13, 'A Tale of Two Cities',                   8,  'Classic',          1859, 489),
-    (14, 'Moby Dick',                              9,  'Adventure',        1851, 635),
+    (14, 'Moby Dick or The Whale',                 9,  'Adventure',        1851, 635),
     (15, 'Jane Eyre',                              10, 'Romance',          1847, 532);
 
 -- members

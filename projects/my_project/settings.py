@@ -2,30 +2,31 @@
 # the guide (docs/04-write-your-sql.md). Change only the text inside the
 # quotes. projects/library_example/settings.py shows every one filled in.
 
-SITE_NAME = "My Capstone Project"            # the name at the top of every page
-TAGLINE = "One sentence about what this site keeps track of."
-ICON = "database"                            # any icon name from icons.getbootstrap.com
+SITE_NAME = "Style Journal"            # the name at the top of every page
+TAGLINE = "A personal wardrobe and thrift collection that tracks clothing purchases, spending, and wear history."
+ICON = "bag-heart"                            # any icon name from icons.getbootstrap.com
 
-YOUR_NAME = "Your Name"
+YOUR_NAME = "Angelina Nguyen"
 COURSE = "CIS 4720"                          # or CIS 2020
-GITHUB_URL = ""                              # your repository address, once you have one
+GITHUB_URL = "https://github.com/anguyen820/cis4720-capstone.git"                              # your repository address, once you have one
 
 # What one row on the Browse page is called, for example "recipe" and "recipes"
-ITEM = "item"
-ITEMS = "items"
+ITEM = "garment"
+ITEMS = "garments"
 
-BROWSE_TITLE = "All items"
-BROWSE_INTRO = "Every item, in order. Click one to see its details."
+BROWSE_TITLE = "My Wardrobe"
+BROWSE_INTRO = "Explore the wardrobe collection and click on a garment to view its details."
 
-DETAIL_RELATED_TITLE = "Related rows"
-DETAIL_RELATED_EMPTY = "Nothing related to this one yet."
+DETAIL_RELATED_TITLE = "Wear History"
+DETAIL_RELATED_EMPTY = "This garment has not been worn yet."
 
-SEARCH_HINT = "Search by name"
 
-REPORT_TITLE = "Summary"
-REPORT_INTRO = "One sentence about what this report counts or averages."
+SEARCH_HINT = "Search by garment name, brand, or category"
 
-ADD_TITLE = "Add an item"
+REPORT_TITLE = "Thrift Spending Analysis"
+REPORT_INTRO = "Compare total spending, average purchase prices, and the number of garments purchased from each store."
+
+ADD_TITLE = "Add a Garment"
 
 # One entry for each box on the Add page, in the order they should appear.
 # The name must match a placeholder in queries/add.sql (name "title" fills
