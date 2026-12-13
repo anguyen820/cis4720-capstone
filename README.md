@@ -2,7 +2,7 @@
 
 
 
-**Live site:** https://your-app-name.onrender.com
+**Live site:** https://style-journal.onrender.com/
 **Built by:** Angelina Nguyen, CIS 4720
 
 Style Journal is a personal wardrobe and thrift collection database that keeps track of clothing purchases, thrift stores, and wear history. It helps users organize their wardrobe, track their spending, and compare purchase prices across different stores.
